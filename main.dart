@@ -1,35 +1,13 @@
-void main {
-    print("Hello,Ahmed");
+void main(){
+print ("first dart code");
 
-    
-  PaymentMethod Paymethode;
-  Paymethode = new JaibMethod ();
-  Paymethode.pay(20.0);
-
-  Paymethode = new JwallyMethod ();
-  Paymethode.pay(30.0);
+Math math = new Math();
+print(math.sum(5, 10));
 }
 
-abstract class PaymentMethod {
-  bool pay(double amount);
-}
-
-class JaibMethod implements PaymentMethod {
-  @override
-  bool pay(double amount) {
-    print("paying $amount using JaibMethod");
-    return true;
-  }
-}
-
-class JwallyMethod implements PaymentMethod {
-  @override
-  bool pay(double amount) {
-    print("paying $amount using JwallyMethod");
-    return true;
-  }
-}
-
-abstract class paymentMethode{
-    bool pay(double amount);
+class Math{
+    Math(){}
+    sum(a,b){
+        return a + b;
+    }
 }
